@@ -1,0 +1,30 @@
+.kpi{
+  padding: 14px 14px 12px 14px;
+  border-radius: var(--radius2);
+  border: 1px solid rgba(255,255,255,0.10);
+  background: rgba(255,255,255,0.05);
+}
+
+.label{
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.value{
+  font-size: 22px;
+  font-weight: 900;
+  letter-spacing: 0.2px;
+}
+
+.hint{
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--muted2);
+  line-height: 1.35;
+}
+
+.neutral{ box-shadow: 0 0 0 1px rgba(255,255,255,0.02) inset; }
+.good{ border-color: rgba(25,195,125,0.35); background: rgba(25,195,125,0.10); }
+.warn{ border-color: rgba(251,191,36,0.35); background: rgba(251,191,36,0.10); }
+.bad{ border-color: rgba(251,113,133,0.35); background: rgba(251,113,133,0.10); }

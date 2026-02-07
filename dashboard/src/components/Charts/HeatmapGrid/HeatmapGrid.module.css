@@ -1,0 +1,45 @@
+.wrap{
+  width: 100%;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.grid{
+  display: grid;
+  gap: 2px;
+  min-width: 900px;
+}
+
+.corner{
+  height: 26px;
+}
+
+.colHead{
+  height: 26px;
+  font-size: 11px;
+  color: rgba(255,255,255,0.70);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  opacity: 0.9;
+}
+
+.row{
+  display: contents;
+}
+
+.rowHead{
+  height: 26px;
+  font-size: 12px;
+  color: rgba(255,255,255,0.85);
+  display:flex;
+  align-items:center;
+  padding-left: 6px;
+}
+
+.cell{
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  border: 1px solid rgba(255,255,255,0.06);
+}

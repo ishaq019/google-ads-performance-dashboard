@@ -1,0 +1,16 @@
+word,cost,clicks,impressions,conversions,top_containing_queries,source_tab,ctr_calc,cpc,flag_high_impr_low_ctr,flag_high_cost_low_clicks
+t,410.48,159,6192,0.0,"(uni t multimeter, uni t clamp meter, uni t)",searches_words,0.02567829457364341,2.5816352201257864,0,0
+uni t,402.71,150,5777,0.0,"(uni t multimeter, uni t clamp meter, uni t)",searches_words,0.02596503375454388,2.6847333333333334,0,0
+meter,247.37,62,4256,0.0,"(lcr meter, uni t clamp meter, clamp meter)",searches_words,0.01456766917293233,3.9898387096774193,0,0
+thermal,225.34,20,3207,0.0,"(thermal camera, thermal imaging camera, thermal imager)",searches_words,0.006236357966947303,11.267,1,0
+world,206.14,12,1191,0.0,"(tool world, tools world)",searches_words,0.010075566750629723,17.17833333333333,0,0
+camera,206.13,16,2691,0.0,"(thermal camera, thermal imaging camera, thermal camera price)",searches_words,0.005945745076179859,12.883125,1,0
+tool,195.85,8,968,0.0,(tool world),searches_words,0.008264462809917356,24.48125,1,0
+multimeter,177.08,110,6028,0.0,"(uni t multimeter, multimeter, unit multimeter)",searches_words,0.01824817518248175,1.609818181818182,0,0
+clamp meter,133.21,40,2498,0.0,"(uni t clamp meter, clamp meter, dc clamp meter)",searches_words,0.016012810248198558,3.3302500000000004,0,0
+electronic load,127.65,14,918,0.0,"(electronic load, dc electronic load, electronic load tester)",searches_words,0.015250544662309368,9.117857142857144,0,0
+oscilloscope,106.67,25,3038,0.0,"(oscilloscope, dso oscilloscope, digital oscilloscope)",searches_words,0.008229098090849244,4.2668,1,0
+dc,106.59,11,1155,0.0,"(dc electronic load, dc clamp meter, ac dc clamp meter)",searches_words,0.009523809523809525,9.69,1,0
+ut61e+,71.65,24,327,0.0,"(uni t ut61e+, ut61e+)",searches_words,0.07339449541284404,2.985416666666667,0,0
+tester,63.98,23,1935,0.0,"(earth tester, earth resistance tester, insulation tester)",searches_words,0.011886304909560724,2.7817391304347825,0,0
+toolworld,54.66,10,2224,0.0,"(toolworld, toolworld in, toolworld india)",searches_words,0.0044964028776978415,5.465999999999999,1,0

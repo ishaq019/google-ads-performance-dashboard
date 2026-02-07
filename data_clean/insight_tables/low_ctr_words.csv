@@ -1,0 +1,16 @@
+word,cost,clicks,impressions,conversions,top_containing_queries,source_tab,ctr_calc,cpc,flag_high_impr_low_ctr,flag_high_cost_low_clicks
+thermal,225.34,20,3207,0.0,"(thermal camera, thermal imaging camera, thermal imager)",searches_words,0.006236357966947303,11.267,1,0
+camera,206.13,16,2691,0.0,"(thermal camera, thermal imaging camera, thermal camera price)",searches_words,0.005945745076179859,12.883125,1,0
+tool,195.85,8,968,0.0,(tool world),searches_words,0.008264462809917356,24.48125,1,0
+oscilloscope,106.67,25,3038,0.0,"(oscilloscope, dso oscilloscope, digital oscilloscope)",searches_words,0.008229098090849244,4.2668,1,0
+dc,106.59,11,1155,0.0,"(dc electronic load, dc clamp meter, ac dc clamp meter)",searches_words,0.009523809523809525,9.69,1,0
+toolworld,54.66,10,2224,0.0,"(toolworld, toolworld in, toolworld india)",searches_words,0.0044964028776978415,5.465999999999999,1,0
+rigol,34.65,4,503,0.0,"(rigol oscilloscope, rigol dho814, rigol dso)",searches_words,0.007952286282306162,8.6625,1,0
+earth,28.35,7,871,0.0,"(earth tester, earth resistance tester, digital earth tester)",searches_words,0.008036739380022962,4.05,1,0
+imaging,23.33,2,511,0.0,(thermal imaging camera),searches_words,0.003913894324853229,11.665,1,0
+resistance tester,18.74,3,358,0.0,"(earth resistance tester, insulation resistance tester)",searches_words,0.008379888268156424,6.246666666666666,1,0
+fluke,16.3,2,275,0.0,"(fluke clamp meter, fluke multimeter)",searches_words,0.007272727272727273,8.15,1,0
+thickness gauge,14.22,4,1041,0.0,"(coating thickness gauge, ultrasonic thickness gauge, paint thickness gauge)",searches_words,0.0038424591738712775,3.555,1,0
+generator,14.02,3,591,0.0,"(function generator, signal generator)",searches_words,0.005076142131979695,4.673333333333333,1,0
+function,10.81,2,468,0.0,(function generator),searches_words,0.004273504273504274,5.405,1,0
+ultrasonic,3.62,1,301,0.0,(ultrasonic thickness gauge),searches_words,0.0033222591362126247,3.62,1,0

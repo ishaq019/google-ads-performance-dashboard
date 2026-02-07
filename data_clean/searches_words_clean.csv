@@ -1,0 +1,84 @@
+word,cost,clicks,impressions,conversions,top_containing_queries,source_tab,ctr_calc,cpc,flag_high_impr_low_ctr,flag_high_cost_low_clicks
+t,410.48,159,6192,0.0,"(uni t multimeter, uni t clamp meter, uni t)",searches_words,0.02567829457364341,2.5816352201257864,0,0
+multimeter,177.08,110,6028,0.0,"(uni t multimeter, multimeter, unit multimeter)",searches_words,0.01824817518248175,1.609818181818182,0,0
+uni t,402.71,150,5777,0.0,"(uni t multimeter, uni t clamp meter, uni t)",searches_words,0.02596503375454388,2.6847333333333334,0,0
+meter,247.37,62,4256,0.0,"(lcr meter, uni t clamp meter, clamp meter)",searches_words,0.01456766917293233,3.9898387096774193,0,0
+thermal,225.34,20,3207,0.0,"(thermal camera, thermal imaging camera, thermal imager)",searches_words,0.006236357966947303,11.267,1,0
+oscilloscope,106.67,25,3038,0.0,"(oscilloscope, dso oscilloscope, digital oscilloscope)",searches_words,0.008229098090849244,4.2668,1,0
+camera,206.13,16,2691,0.0,"(thermal camera, thermal imaging camera, thermal camera price)",searches_words,0.005945745076179859,12.883125,1,0
+clamp meter,133.21,40,2498,0.0,"(uni t clamp meter, clamp meter, dc clamp meter)",searches_words,0.016012810248198558,3.3302500000000004,0,0
+toolworld,54.66,10,2224,0.0,"(toolworld, toolworld in, toolworld india)",searches_words,0.0044964028776978415,5.465999999999999,1,0
+unit,43.57,40,1950,0.0,"(unit multimeter, unit t multimeter, unit clamp meter)",searches_words,0.020512820512820513,1.08925,0,0
+tester,63.98,23,1935,0.0,"(earth tester, earth resistance tester, insulation tester)",searches_words,0.011886304909560724,2.7817391304347825,0,0
+world,206.14,12,1191,0.0,"(tool world, tools world)",searches_words,0.010075566750629723,17.17833333333333,0,0
+dc,106.59,11,1155,0.0,"(dc electronic load, dc clamp meter, ac dc clamp meter)",searches_words,0.009523809523809525,9.69,1,0
+lcr meter,51.14,13,1044,0.0,"(lcr meter, uni t lcr meter)",searches_words,0.012452107279693486,3.933846153846154,0,0
+thickness gauge,14.22,4,1041,0.0,"(coating thickness gauge, ultrasonic thickness gauge, paint thickness gauge)",searches_words,0.0038424591738712775,3.555,1,0
+tool,195.85,8,968,0.0,(tool world),searches_words,0.008264462809917356,24.48125,1,0
+electronic load,127.65,14,918,0.0,"(electronic load, dc electronic load, electronic load tester)",searches_words,0.015250544662309368,9.117857142857144,0,0
+earth,28.35,7,871,0.0,"(earth tester, earth resistance tester, digital earth tester)",searches_words,0.008036739380022962,4.05,1,0
+dso,48.43,9,849,0.0,"(dso oscilloscope, uni t dso, dso)",searches_words,0.01060070671378092,5.381111111111111,0,0
+digital,22.27,9,812,0.0,"(digital oscilloscope, digital storage oscilloscope, digital multimeter)",searches_words,0.011083743842364532,2.4744444444444444,0,0
+power supply,42.96,13,796,0.0,"(uni t power supply, dc power supply, bench power supply)",searches_words,0.016331658291457288,3.3046153846153845,0,0
+price,7.28,8,668,0.0,"(oscilloscope price, uni t multimeter price, thermal camera price)",searches_words,0.011976047904191617,0.91,0,0
+leakage,27.81,9,607,0.0,"(leakage current clamp meter, thermal scanner for water leakage, earth leakage tester)",searches_words,0.014827018121911038,3.09,0,0
+generator,14.02,3,591,0.0,"(function generator, signal generator)",searches_words,0.005076142131979695,4.673333333333333,1,0
+imaging,23.33,2,511,0.0,(thermal imaging camera),searches_words,0.003913894324853229,11.665,1,0
+rigol,34.65,4,503,0.0,"(rigol oscilloscope, rigol dho814, rigol dso)",searches_words,0.007952286282306162,8.6625,1,0
+function,10.81,2,468,0.0,(function generator),searches_words,0.004273504273504274,5.405,1,0
+ut33d+,14.23,15,440,0.0,"(uni t ut33d+, ut33d+)",searches_words,0.03409090909090909,0.9486666666666667,0,0
+unity,13.56,11,439,0.0,"(unity multimeter, unity clamp meter)",searches_words,0.025056947608200455,1.2327272727272727,0,0
+bench,17.35,5,419,0.0,"(bench multimeter, bench power supply, bench top multimeter)",searches_words,0.011933174224343675,3.47,0,0
+resistance tester,18.74,3,358,0.0,"(earth resistance tester, insulation resistance tester)",searches_words,0.008379888268156424,6.246666666666666,1,0
+dft,0.0,0,340,0.0,(dft meter),searches_words,0.0,,1,0
+ut61e+,71.65,24,327,0.0,"(uni t ut61e+, ut61e+)",searches_words,0.07339449541284404,2.985416666666667,0,0
+thermal scanner,0.0,0,326,0.0,"(thermal scanner, thermal scanner for water leakage)",searches_words,0.0,,1,0
+leakage current,25.91,8,323,0.0,"(leakage current clamp meter, leakage current tester)",searches_words,0.02476780185758514,3.23875,0,0
+coating,0.0,0,304,0.0,(coating thickness gauge),searches_words,0.0,,1,0
+ultrasonic,3.62,1,301,0.0,(ultrasonic thickness gauge),searches_words,0.0033222591362126247,3.62,1,0
+paint,10.6,3,295,0.0,(paint thickness gauge),searches_words,0.010169491525423728,3.533333333333333,0,0
+ut210e,11.99,8,291,0.0,"(uni t ut210e, ut210e)",searches_words,0.027491408934707903,1.49875,0,0
+insulation,0.92,1,277,0.0,"(insulation tester, insulation resistance tester)",searches_words,0.0036101083032490976,0.92,1,0
+ohm,18.43,4,277,0.0,(micro ohm meter),searches_words,0.01444043321299639,4.6075,0,0
+micro,18.43,4,277,0.0,(micro ohm meter),searches_words,0.01444043321299639,4.6075,0,0
+fluke,16.3,2,275,0.0,"(fluke clamp meter, fluke multimeter)",searches_words,0.007272727272727273,8.15,1,0
+ac,7.53,3,264,0.0,(ac dc clamp meter),searches_words,0.011363636363636364,2.5100000000000002,0,0
+toolsworld,2.94,1,248,0.0,(toolsworld),searches_words,0.004032258064516129,2.94,1,0
+tools,10.29,4,223,0.0,(tools world),searches_words,0.017937219730941704,2.5725,0,0
+storage,0.0,0,207,0.0,(digital storage oscilloscope),searches_words,0.0,,1,0
+utl8212,9.33,9,205,0.0,(uni t utl8212),searches_words,0.04390243902439024,1.0366666666666666,0,0
+benchtop,16.99,4,192,0.0,(benchtop multimeter),searches_words,0.020833333333333332,4.2475,0,0
+imager,19.21,4,190,0.0,(thermal imager),searches_words,0.021052631578947368,4.8025,0,0
+in,0.0,0,189,0.0,(toolworld in),searches_words,0.0,,0,0
+utd2102cex+,33.36,5,187,0.0,(uni t utd2102cex+),searches_words,0.026737967914438502,6.672,0,0
+wire,1.69,1,185,0.0,(wire tracker),searches_words,0.005405405405405406,1.69,0,0
+tracker,1.69,1,185,0.0,(wire tracker),searches_words,0.005405405405405406,1.69,0,0
+water,0.0,0,160,0.0,(thermal scanner for water leakage),searches_words,0.0,,0,0
+for,0.0,0,160,0.0,(thermal scanner for water leakage),searches_words,0.0,,0,0
+ut89x,2.98,2,139,0.0,(ut89x),searches_words,0.014388489208633094,1.49,0,0
+detector,41.24,4,138,0.0,(refrigerant leak detector),searches_words,0.028985507246376812,10.31,0,0
+refrigerant,41.24,4,138,0.0,(refrigerant leak detector),searches_words,0.028985507246376812,10.31,0,0
+leak,41.24,4,138,0.0,(refrigerant leak detector),searches_words,0.028985507246376812,10.31,0,0
+channel,12.39,3,135,0.0,(4 channel oscilloscope),searches_words,0.022222222222222223,4.13,0,0
+4,12.39,3,135,0.0,(4 channel oscilloscope),searches_words,0.022222222222222223,4.13,0,0
+dho814,6.6,2,132,0.0,(rigol dho814),searches_words,0.015151515151515152,3.3,0,0
+programmable,7.85,2,127,0.0,(programmable power supply),searches_words,0.015748031496062992,3.925,0,0
+ut61b+,9.54,4,126,0.0,(ut61b+),searches_words,0.031746031746031744,2.385,0,0
+top,5.78,2,124,0.0,(bench top multimeter),searches_words,0.016129032258064516,2.89,0,0
+signal,3.21,1,123,0.0,(signal generator),searches_words,0.008130081300813009,3.21,0,0
+elcb,9.75,3,120,0.0,(elcb tester),searches_words,0.025,3.25,0,0
+hipot,6.04,5,119,0.0,(hipot tester),searches_words,0.04201680672268908,1.208,0,0
+ut139c,3.76,3,116,0.0,(uni t ut139c),searches_words,0.02586206896551724,1.2533333333333332,0,0
+auto,2.79,7,114,0.0,(uni t multimeter auto range),searches_words,0.06140350877192982,0.3985714285714286,0,0
+ut203+,2.94,3,114,0.0,(uni t ut203+),searches_words,0.02631578947368421,0.98,0,0
+range,2.79,7,114,0.0,(uni t multimeter auto range),searches_words,0.06140350877192982,0.3985714285714286,0,0
+smd,0.35,1,111,0.0,(smd tester),searches_words,0.009009009009009009,0.35,0,0
+rms,1.49,1,109,0.0,(true rms multimeter),searches_words,0.009174311926605505,1.49,0,0
+TRUE,1.49,1,109,0.0,(true rms multimeter),searches_words,0.009174311926605505,1.49,0,0
+lan,5.12,1,105,0.0,(lan tester),searches_words,0.009523809523809525,5.12,0,0
+keysight,0.0,0,103,0.0,(keysight oscilloscope),searches_words,0.0,,0,0
+ut117c,24.16,6,100,0.0,(uni t ut117c),searches_words,0.06,4.026666666666666,0,0
+ds1054z,0.0,0,98,0.0,(rigol ds1054z),searches_words,0.0,,0,0
+esr,44.59,5,97,0.0,(esr meter),searches_words,0.05154639175257732,8.918000000000001,0,0
+india,0.0,0,96,0.0,(toolworld india),searches_words,0.0,,0,0
+rcd,1.03,2,95,0.0,(rcd tester),searches_words,0.021052631578947368,0.515,0,0
